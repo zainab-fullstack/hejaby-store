@@ -1,0 +1,40 @@
+/* خلفية عامة للقسم */
+section.py-5 {
+  background-color: #fafafa; /* رمادي فاتح بدل البيج */
+  padding: 60px 0;
+}
+
+/* صور البراند */
+.category-carousel img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover; 
+  border-radius: 50%; /* يخليها دايرة صافية */
+  border: 3px solid #ddd; /* إطار رفيع رمادي فاتح */
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin: auto;
+  display: block;
+}
+
+/* تأثير عند المرور بالماوس */
+.category-carousel img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* حذف الباكجراوند اللي كان مدي شكل مربع */
+.category-carousel .swiper-slide {
+  padding: 20px 10px;
+  background:#f5f8f5; 
+  border-radius: 0;
+  text-align: center;
+}
+
+/* عنوان البراند */
+.category-carousel .category-title {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #444040;
+}
